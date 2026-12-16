@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#34d399" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#34d399" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="c1"><rect x="24" y="68" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.0214;0.0786;1" values="0;0;80;80"/></rect></clipPath>
+    <clipPath id="c2"><rect x="24" y="94" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.0929;0.1643;1" values="0;0;400;400"/></rect></clipPath>
+    <clipPath id="c3"><rect x="24" y="120" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.1857;0.25;1" values="0;0;145;145"/></rect></clipPath>
+    <clipPath id="c4"><rect x="24" y="146" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.2643;0.3357;1" values="0;0;435;435"/></rect></clipPath>
+    <clipPath id="c5"><rect x="24" y="172" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.3571;0.4143;1" values="0;0;135;135"/></rect></clipPath>
+    <clipPath id="c6"><rect x="24" y="198" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.4286;0.5;1" values="0;0;400;400"/></rect></clipPath>
+    <clipPath id="c7"><rect x="24" y="224" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.5214;0.5857;1" values="0;0;172;172"/></rect></clipPath>
+    <clipPath id="c8"><rect x="24" y="250" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.6;0.7;1" values="0;0;625;625"/></rect></clipPath>
+    <clipPath id="c9"><rect x="24" y="276" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.7214;0.7714;1" values="0;0;80;80"/></rect></clipPath>
+    <clipPath id="c10"><rect x="24" y="302" height="24" width="0"><animate attributeName="width" dur="14s" repeatCount="indefinite" keyTimes="0;0.7857;0.8571;1" values="0;0;230;230"/></rect></clipPath>
+  </defs>
+
+  <rect x="10" y="10" width="780" height="340" rx="12" fill="#0d1117"/>
+  <rect x="10" y="10" width="780" height="340" rx="12" fill="url(#grid)"/>
+  <rect x="10" y="10" width="780" height="340" rx="12" fill="none" stroke="#34d399" stroke-width="1.5">
+    <animate attributeName="stroke-opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="10" y="10" width="780" height="34" rx="12" fill="#161b22"/>
+  <rect x="10" y="30" width="780" height="14" fill="#161b22"/>
+  <circle cx="34" cy="27" r="6" fill="#ff5f57"/>
+  <circle cx="56" cy="27" r="6" fill="#febc2e"/>
+  <circle cx="78" cy="27" r="6" fill="#28c840"/>
+  <text x="400" y="32" text-anchor="middle" font-family="'JetBrains Mono','Courier New',monospace" font-size="13" fill="#8b949e">tanishka@dev: ~</text>
+
+  <g font-family="'JetBrains Mono','Courier New',monospace" font-size="15" xml:space="preserve">
+    <text x="24" y="85"  clip-path="url(#c1)"><tspan fill="#34d399">$ </tspan><tspan fill="#ffffff">whoami</tspan></text>
+    <text x="24" y="111" clip-path="url(#c2)" fill="#7ee0bd">tanishka_jadhav · TY B.Sc. Computer Science</text>
+
+    <text x="24" y="137" clip-path="url(#c3)"><tspan fill="#34d399">$ </tspan><tspan fill="#ffffff">cat focus.txt</tspan></text>
+    <text x="24" y="163" clip-path="url(#c4)" fill="#7ee0bd">full-stack web · cybersecurity · genai security</text>
+
+    <text x="24" y="189" clip-path="url(#c5)"><tspan fill="#34d399">$ </tspan><tspan fill="#ffffff">ls projects/</tspan></text>
+    <text x="24" y="215" clip-path="url(#c6)" fill="#7ee0bd">CyberSisterhood  GearLink  ShivTours  Spark</text>
+
+    <text x="24" y="241" clip-path="url(#c7)"><tspan fill="#34d399">$ </tspan><tspan fill="#ffffff">cat research.txt</tspan></text>
+    <text x="24" y="267" clip-path="url(#c8)" fill="#7ee0bd">From Darkness to Dignity: Safeguarding Women in India's IT Workforce</text>
+
+    <text x="24" y="293" clip-path="url(#c9)"><tspan fill="#34d399">$ </tspan><tspan fill="#ffffff">status</tspan></text>
+    <text x="24" y="319" clip-path="url(#c10)"><tspan fill="#34d399">&gt; </tspan><tspan fill="#ffffff">open to collaborations</tspan></text>
+  </g>
+
+  <rect x="262" y="306" width="9" height="16" fill="#34d399" opacity="0">
+    <animate attributeName="opacity" dur="14s" repeatCount="indefinite" calcMode="discrete"
+             keyTimes="0;0.857;0.858;0.9;0.93;0.96;0.99;1" values="0;0;1;0;1;0;1;0"/>
+  </rect>
+
+  <rect x="11" y="44" width="778" height="36" fill="url(#scan)" pointer-events="none">
+    <animate attributeName="y" values="44;314;44" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>
