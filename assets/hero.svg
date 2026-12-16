@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d13" />
+      <stop offset="55%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#071a18" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="60%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0" />
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </linearGradient>
+
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22" />
+      <stop offset="70%" stop-color="#0f766e" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#162729" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="296" rx="18" />
+    </clipPath>
+
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+
+      @keyframes spinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes scanMove {
+        0% { transform: translateY(-50px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateY(310px); opacity: 0; }
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.45; transform: scale(0.92); }
+        50% { opacity: 1; transform: scale(1.18); }
+      }
+      @keyframes streamFlow {
+        from { stroke-dashoffset: 240; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      .ring-outer { animation: spinCW 26s linear infinite; }
+      .ring-mid { animation: spinCCW 16s linear infinite; }
+      .ring-inner { animation: spinCW 10s linear infinite; }
+      .scan-beam { animation: scanMove 5.5s ease-in-out infinite; }
+      .pulse-dot { animation: pulseGlow 2.4s ease-in-out infinite; }
+      .data-stream { animation: streamFlow 4s linear infinite; }
+      .cursor { animation: blinkCursor 1.1s infinite; }
+    </style>
+  </defs>
+
+  <!-- Card Background & Grid -->
+  <rect x="2" y="2" width="1196" height="296" rx="18" fill="url(#bgGrad)" stroke="#1a3b38" stroke-width="1.5" />
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="1196" height="296" fill="url(#cyberGrid)" opacity="0.55" />
+    <circle cx="975" cy="154" r="195" fill="url(#radarGlow)" />
+    <rect class="scan-beam" x="0" y="0" width="1200" height="48" fill="url(#scanGrad)" />
+    <line class="data-stream" x1="0" y1="293" x2="1200" y2="293" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="16 12" opacity="0.7" />
+  </g>
+
+  <!-- HUD Corner Brackets -->
+  <path d="M 18 42 L 18 18 L 42 18" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 1158 18 L 1182 18 L 1182 42" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 18 258 L 18 282 L 42 282" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M 1158 282 L 1182 282 L 1182 258" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Top Telemetry Bar -->
+  <rect x="64" y="34" width="235" height="24" rx="12" fill="#0f2926" stroke="#1f5c54" stroke-width="1" />
+  <g transform="translate(80, 46)">
+    <circle class="pulse-dot" cx="0" cy="0" r="4.5" fill="#34d399" />
+  </g>
+  <text x="95" y="50" class="mono" font-size="11.5" font-weight="600" fill="#6ee7b7" letter-spacing="1.2">SEC-FIRST // ONLINE</text>
+  <text x="745" y="50" class="mono" font-size="11.5" fill="#64748b" letter-spacing="1">LOC: MAHARASHTRA, IN</text>
+
+  <!-- Main Left Identity Block -->
+  <text x="64" y="96" class="mono" font-size="15" font-weight="600" fill="#34d399">&gt; ./init_profile --user tanishka-j16</text>
+  <rect class="cursor" x="408" y="83" width="9" height="16" rx="1.5" fill="#34d399" />
+
+  <text x="62" y="156" class="sans" font-size="54" font-weight="800" fill="#ffffff" letter-spacing="1.5">TANISHKA JADHAV</text>
+  <rect x="64" y="170" width="320" height="3.5" rx="2" fill="url(#accentGrad)" />
+
+  <text x="64" y="204" class="sans" font-size="19" font-weight="500" fill="#cbd5e1">
+    Full-Stack Developer  <tspan fill="#34d399">•</tspan>  Cybersecurity  <tspan fill="#34d399">•</tspan>  Generative AI Security
+  </text>
+
+  <!-- Credential Chips -->
+  <rect x="64" y="226" width="212" height="30" rx="6" fill="#131c26" stroke="#224a45" stroke-width="1" />
+  <text x="80" y="246" class="mono" font-size="12.5" fill="#a7f3d0">TY B.Sc. Computer Science</text>
+
+  <rect x="290" y="226" width="198" height="30" rx="6" fill="#131c26" stroke="#224a45" stroke-width="1" />
+  <text x="307" y="246" class="mono" font-size="12.5" fill="#a7f3d0">GenAI &amp; Network Security</text>
+
+  <rect x="502" y="226" width="206" height="30" rx="6" fill="#131c26" stroke="#224a45" stroke-width="1" />
+  <text x="519" y="246" class="mono" font-size="12.5" fill="#a7f3d0">Digital Safety Research</text>
+
+  <!-- Right Animated Cyber Radar + Shield Emblem -->
+  <g transform="translate(975, 156)">
+    <!-- Crosshair Axis -->
+    <line x1="-112" y1="0" x2="112" y2="0" stroke="#163834" stroke-width="1" stroke-dasharray="4 4" />
+    <line x1="0" y1="-112" x2="0" y2="112" stroke="#163834" stroke-width="1" stroke-dasharray="4 4" />
+
+    <!-- Outer Rotating Ring -->
+    <g class="ring-outer">
+      <circle cx="0" cy="0" r="98" stroke="#1f5c54" stroke-width="1.5" stroke-dasharray="18 10 6 10" />
+      <circle cx="98" cy="0" r="4" fill="#34d399" />
+      <circle cx="-98" cy="0" r="3" fill="#06b6d4" />
+    </g>
+
+    <!-- Middle Counter-Rotating Ring -->
+    <g class="ring-mid">
+      <circle cx="0" cy="0" r="76" stroke="#34d399" stroke-width="2" stroke-dasharray="46 28 16 28" opacity="0.8" />
+      <circle cx="0" cy="-76" r="3.5" fill="#6ee7b7" />
+    </g>
+
+    <!-- Inner Rotating Ring -->
+    <g class="ring-inner">
+      <circle cx="0" cy="0" r="52" stroke="#10b981" stroke-width="1.5" stroke-dasharray="12 8" opacity="0.65" />
+    </g>
+
+    <!-- Center Cyber Shield -->
+    <path d="M 0 -30 L 24 -20 L 24 2 C 24 18 12 29 0 34 C -12 29 -24 18 -24 2 L -24 -20 Z" fill="#0d2623" stroke="#34d399" stroke-width="2.2" />
+    <path d="M -8 2 L -2 8 L 10 -6" stroke="#6ee7b7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
