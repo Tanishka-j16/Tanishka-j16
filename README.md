@@ -1,13 +1,24 @@
 <!-- ========================================================= -->
-<!--  HERO SECTION: VENOM TWINKLING BANNER + TYPING SUBTITLE   -->
+<!--  UNIQUE CYBER HUD HERO + ROLE TYPEWRITER + PAC-MAN GRID    -->
 <!-- ========================================================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0f766e,100:34d399&height=240&section=header&text=Tanishka%20Jadhav&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Cybersecurity%20%7C%20Generative%20AI%20Security&descSize=17&descAlignY=60&animation=twinkling" width="100%" alt="Tanishka Jadhav Header" />
+<img src="./assets/hero.svg" width="100%" alt="Tanishka Jadhav Animated Cyber HUD Banner" />
+
+<br/>
 
 <a href="https://github.com/Tanishka-j16">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=1000&color=34D399&center=true&vCenter=true&width=720&height=42&lines=Full-Stack+Web+Developer+%7C+Security-First+Mindset+%F0%9F%9B%A1%EF%B8%8F;TY+B.Sc.+Computer+Science+%E2%80%A2+Maharashtra%2C+India+%F0%9F%8E%93;Exploring+Generative+AI+%26+Network+Security+%F0%9F%A4%96;Researching+Digital+Safety+for+Women+in+Tech+%F0%9F%94%90" alt="Role Typing Animation" />
 </a>
+
+<br/>
+
+<!-- Pac-Man Contribution Grid Right After Name Animation -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/pacman-contribution-graph.svg" />
+</picture>
 
 <br/><br/>
 
@@ -135,19 +146,6 @@ developer:
   </tr>
 </table>
 
-<br/>
-
-<!-- ========================================================= -->
-<!--  PAC-MAN CONTRIBUTION GRID (Placed Between Sections)      -->
-<!-- ========================================================= -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/pacman-contribution-graph.svg" />
-    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/pacman-contribution-graph.svg" />
-  </picture>
-</div>
-
 ---
 
 ## Research
@@ -228,7 +226,8 @@ Investigating digital safety practices, network security fundamentals, and pract
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishka-j16&bg_color=161b22&color=34d399&line=0f766e&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+<!-- Fixed Cloudflare Workers Contribution Graph Endpoint -->
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tanishka-j16&bg_color=161b22&color=34d399&line=0f766e&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
