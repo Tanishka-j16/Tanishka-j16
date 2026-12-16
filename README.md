@@ -184,4 +184,168 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=1400&color=6EE7B7&background=161B22&center=true&vCenter=true&width=780&height=42&lines=%5BPAPER%5D+From+Darkness+to+Dignity%3A+Safeguarding+Women+in+India%27s+IT+Workforce;%5BTRACK+01%5D+Automata-Based+Detection+of+Prompt+Injection+Attacks+in+GenAI;%5BTRACK+02%5D+Cyberbullying+%26+Toxic+Language+Detection;%5BTRACK+03%5D+Cybersecurity+%26+Digital+Safety" alt="Research Ticker" />
 </div>
 
-> 📄 **Research Paper:** *"From Darkness to Dignity
+> 📄 **Research Paper:** *"From Darkness to Dignity: Safeguarding Women in India's IT Workforce"*
+
+<details>
+<summary><b>🧠 Track 01 — Automata-Based Detection of Prompt Injection Attacks in Generative AI</b></summary>
+
+<br/>
+
+Studying automata-driven detection techniques to identify prompt injection patterns and strengthen Generative AI input boundaries.
+
+</details>
+
+<details>
+<summary><b>💬 Track 02 — Cyberbullying &amp; Toxic Language Detection</b></summary>
+
+<br/>
+
+Exploring automated approaches for recognizing online harassment and toxic language across digital platforms.
+
+</details>
+
+<details>
+<summary><b>🔐 Track 03 — Cybersecurity &amp; Digital Safety</b></summary>
+
+<br/>
+
+Investigating digital safety practices, network security fundamentals, and practical safeguards for safer online spaces.
+
+</details>
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+<h3>💻 Programming Languages</h3>
+<img src="https://skillicons.dev/icons?i=py,java,js,html,css" alt="Programming Languages" />
+
+<br/><br/>
+
+<h3>⚛️ Frontend &amp; Frameworks</h3>
+<img src="https://skillicons.dev/icons?i=react,nextjs" alt="Frontend & Frameworks" />
+
+<br/><br/>
+
+<h3>⚙️ Backend &amp; Databases</h3>
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,mysql" alt="Backend & Databases" />
+
+<br/><br/>
+
+<h3>🛡️ Security, OS &amp; Tools</h3>
+<img src="https://skillicons.dev/icons?i=linux,kali,git,github" alt="Security, OS & Tools" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🚀 Tech Highlights
+
+| Category | Technologies |
+| :--- | :--- |
+| 💻 Languages | Python • Java • JavaScript • HTML • CSS |
+| ⚛️ Frontend | React • Next.js |
+| ⚙️ Backend & Data | Node.js • Supabase • MySQL |
+| 🛡️ OS & Tools | Linux • Kali Linux • Git • GitHub |
+
+</div>
+
+<details>
+<summary><b>🏷️ View Full Stack Badges</b></summary>
+
+<br/>
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=0d1117)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+</details>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Tanishka-j16&background=161b22&ring=34d399&fire=34d399&currStreakLabel=34d399&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&hide_border=true" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tanishka-j16&theme=tokyonight" alt="Profile Summary & Contribution Chart" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tanishka-j16&theme=tokyonight" alt="Repos Per Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tanishka-j16&theme=tokyonight" alt="Most Commit Language" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tanishka-j16&theme=tokyonight" alt="GitHub Stats Summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Tanishka-j16&theme=tokyonight&utcOffset=5.5" alt="Productive Time (IST)" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tanishka-j16&bg_color=161b22&color=34d399&line=0f766e&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
+
+</div>
+
+---
+
+## Interests
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h3>🎧 Music</h3>
+      <p>Unwinding with music to reset focus and keep creative momentum between coding sessions.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>📚 Reading</h3>
+      <p>Reading across technology, security, and broader ideas to sharpen perspective beyond the screen.</p>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h3>🛰️ Exploring Tech</h3>
+      <p>Experimenting with emerging tools, developer workflows, and new directions in AI and security.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Connect
+
+<div align="center">
+
+Open to collaborating on **Full-Stack Web Development**, **Cybersecurity**, and **Generative AI Security Research**.
+
+<br/>
+
+<a href="https://www.linkedin.com/in/tanishka-j-235697352/"><img src="https://img.shields.io/badge/Message_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://github.com/Tanishka-j16"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:34d399,50:0f766e,100:0d1117&height=110&section=footer&animation=scaleIn" width="100%" alt="Animated Footer" />
+
+</div>
