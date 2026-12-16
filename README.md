@@ -135,6 +135,19 @@ developer:
   </tr>
 </table>
 
+<br/>
+
+<!-- ========================================================= -->
+<!--  PAC-MAN CONTRIBUTION GRID (Placed Between Sections)      -->
+<!-- ========================================================= -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/pacman-contribution-graph.svg" />
+  </picture>
+</div>
+
 ---
 
 ## Research
@@ -213,28 +226,9 @@ Investigating digital safety practices, network security fundamentals, and pract
 
 <img src="https://streak-stats.demolab.com/?user=Tanishka-j16&background=161b22&ring=34d399&fire=34d399&currStreakLabel=34d399&sideLabels=e6edf3&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&hide_border=true" alt="GitHub Streak" />
 
-</div>
+<br/><br/>
 
-<details>
-<summary><b>📈 Expand Contribution Activity Graph</b></summary>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishka-j16&bg_color=161b22&color=34d399&line=0f766e&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
-</div>
-
-</details>
-
-<br/>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/github-snake.svg" />
-  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Tanishka-j16/Tanishka-j16/output/github-snake.svg" />
-</picture>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tanishka-j16&bg_color=161b22&color=34d399&line=0f766e&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
