@@ -22,13 +22,20 @@
 
 <br/><br/>
 
-<!-- Interactive Navigation Bar -->
-<a href="#about"><img src="https://img.shields.io/badge/01-About-0f766e?style=flat-square&labelColor=0d1117" alt="About" /></a>
-<a href="#featured-projects"><img src="https://img.shields.io/badge/02-Projects-0f766e?style=flat-square&labelColor=0d1117" alt="Projects" /></a>
-<a href="#research"><img src="https://img.shields.io/badge/03-Research-0f766e?style=flat-square&labelColor=0d1117" alt="Research" /></a>
-<a href="#tech-stack"><img src="https://img.shields.io/badge/04-Tech_Stack-0f766e?style=flat-square&labelColor=0d1117" alt="Tech Stack" /></a>
-<a href="#github-analytics"><img src="https://img.shields.io/badge/05-Analytics-0f766e?style=flat-square&labelColor=0d1117" alt="Analytics" /></a>
-<a href="#connect"><img src="https://img.shields.io/badge/06-Connect-0f766e?style=flat-square&labelColor=0d1117" alt="Connect" /></a>
+<!-- ========================================================= -->
+<!--  INTERACTIVE CYBER COMMAND DOCK                           -->
+<!-- ========================================================= -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2400&pause=1200&color=6EE7B7&center=true&vCenter=true&width=520&height=26&lines=tanishka%40kali%3A~%24+select+a+module+below+%E2%86%93;tanishka%40kali%3A~%24+.%2Fnavigate+--interactive" alt="Command Dock Prompt" />
+
+<br/>
+
+<a href="#about"><img src="https://img.shields.io/badge/%24_whoami-About-0f766e?style=for-the-badge&logo=gnubash&logoColor=34d399&labelColor=161b22" alt="About" /></a>
+<a href="#featured-projects"><img src="https://img.shields.io/badge/%24_ls-Projects-0f766e?style=for-the-badge&logo=netlify&logoColor=34d399&labelColor=161b22" alt="Projects" /></a>
+<a href="#research"><img src="https://img.shields.io/badge/%24_cat-Research-0f766e?style=for-the-badge&logo=gitbook&logoColor=34d399&labelColor=161b22" alt="Research" /></a>
+<a href="#tech-stack"><img src="https://img.shields.io/badge/%24_env-Tech_Stack-0f766e?style=for-the-badge&logo=kalilinux&logoColor=34d399&labelColor=161b22" alt="Tech Stack" /></a>
+<a href="#github-analytics"><img src="https://img.shields.io/badge/%24_git_log-Analytics-0f766e?style=for-the-badge&logo=git&logoColor=34d399&labelColor=161b22" alt="Analytics" /></a>
+<a href="#interests"><img src="https://img.shields.io/badge/%24_grep-Interests-0f766e?style=for-the-badge&logo=gnometerminal&logoColor=34d399&labelColor=161b22" alt="Interests" /></a>
+<a href="#connect"><img src="https://img.shields.io/badge/%24_ping-Connect-0f766e?style=for-the-badge&logo=linkedin&logoColor=34d399&labelColor=161b22" alt="Connect" /></a>
 
 <br/><br/>
 
@@ -177,83 +184,4 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2600&pause=1400&color=6EE7B7&background=161B22&center=true&vCenter=true&width=780&height=42&lines=%5BPAPER%5D+From+Darkness+to+Dignity%3A+Safeguarding+Women+in+India%27s+IT+Workforce;%5BTRACK+01%5D+Automata-Based+Detection+of+Prompt+Injection+Attacks+in+GenAI;%5BTRACK+02%5D+Cyberbullying+%26+Toxic+Language+Detection;%5BTRACK+03%5D+Cybersecurity+%26+Digital+Safety" alt="Research Ticker" />
 </div>
 
-> 📄 **Research Paper:** *"From Darkness to Dignity: Safeguarding Women in India's IT Workforce"*
-
-<details>
-<summary><b>🧠 Track 01 — Automata-Based Detection of Prompt Injection Attacks in Generative AI</b></summary>
-
-<br/>
-
-Studying automata-driven detection techniques to identify prompt injection patterns and strengthen Generative AI input boundaries.
-
-</details>
-
-<details>
-<summary><b>💬 Track 02 — Cyberbullying &amp; Toxic Language Detection</b></summary>
-
-<br/>
-
-Exploring automated approaches for recognizing online harassment and toxic language across digital platforms.
-
-</details>
-
-<details>
-<summary><b>🔐 Track 03 — Cybersecurity &amp; Digital Safety</b></summary>
-
-<br/>
-
-Investigating digital safety practices, network security fundamentals, and practical safeguards for safer online spaces.
-
-</details>
-
----
-
-## Tech Stack
-
-<div align="center">
-
-<h3>💻 Programming Languages</h3>
-<img src="https://skillicons.dev/icons?i=py,java,js,html,css" alt="Programming Languages" />
-
-<br/><br/>
-
-<h3>⚛️ Frontend &amp; Frameworks</h3>
-<img src="https://skillicons.dev/icons?i=react,nextjs" alt="Frontend & Frameworks" />
-
-<br/><br/>
-
-<h3>⚙️ Backend &amp; Databases</h3>
-<img src="https://skillicons.dev/icons?i=nodejs,supabase,mysql" alt="Backend & Databases" />
-
-<br/><br/>
-
-<h3>🛡️ Security, OS &amp; Tools</h3>
-<img src="https://skillicons.dev/icons?i=linux,kali,git,github" alt="Security, OS & Tools" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### 🚀 Tech Highlights
-
-| Category | Technologies |
-| :--- | :--- |
-| 💻 Languages | Python • Java • JavaScript • HTML • CSS |
-| ⚛️ Frontend | React • Next.js |
-| ⚙️ Backend & Data | Node.js • Supabase • MySQL |
-| 🛡️ OS & Tools | Linux • Kali Linux • Git • GitHub |
-
-</div>
-
-<details>
-<summary><b>🏷️ View Full Stack Badges</b></summary>
-
-<br/>
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7
+> 📄 **Research Paper:** *"From Darkness to Dignity
